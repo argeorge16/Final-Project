@@ -36,13 +36,18 @@ To generate the final report:
 
 1. Fork this repository and clone the fork to your local machine.
 2. Open the project directory in RStudio.
-3. Ensure the required R packages are installed.
+3. Ensure the required R packages are installed by running:
+
+  `make install`
+  
 4. Open the Terminal in RStudio.
 5. Run:
 
    `make`
 
-The Makefile will run the R scripts to generate the table and figure and the R Markdown document to generate the final report.
+The `make install` command restores the package environment for this project.
+The `make` command runs the R scripts to generate the table and figure,
+and renders the R Markdown document to generate the final report.
 
 ## Required Table
 
