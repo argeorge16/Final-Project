@@ -18,7 +18,7 @@ which contains information regarding Alzheimer’s Disease and cognitive decline
 
 `code/render_report.R`
 
-  - renders `Final_Project.Rmd`
+  - renders `report/Final_Project.Rmd`
 
 `Final_Project.Rmd`
 
@@ -60,3 +60,21 @@ The code for creating the required figure is located in `code/make_boxplot.R`
 ## Report Description
 
 The final report includes an introduction to the dataset, a descriptive table, a boxplot, and written interpretations of the results.
+
+## Build Docker Image
+
+In your bash/terminal run:
+
+`DOCKER_BUILDKIT=0 docker build -t argeorge16/finalproject:latest .`
+
+## Docker Hub Image
+
+https://hub.docker.com/repository/docker/argeorge16/finalproject/general
+
+## Generate Report with Docker
+
+To generate the report locally using Docker run:
+
+`make report`
+
+Docker will create a `report/` folder, and the final HTML report will appear inside it

@@ -3,5 +3,6 @@ here::i_am(
 )
 
 rmarkdown::render(
-  here::here("Final_Project.Rmd")
+  here::here("Final_Project.Rmd"),
+  output_dir = here::here("report")
 )

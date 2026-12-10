@@ -7,6 +7,7 @@ AlzheimersData <- read.csv(
 AlzheimersRace <- AlzheimersData |>
   dplyr::filter(StratificationCategory2 == "Race/Ethnicity")
 
+library(broom)
 library(gtsummary)
 
 table_one <- AlzheimersRace |>
